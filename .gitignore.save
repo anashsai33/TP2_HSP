@@ -1,0 +1,10 @@
+*.o
+*.out
+*.exe
+*.log
+__pycache__/
+*.pt
+*.pth
+.env
+
+
